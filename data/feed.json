@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:49:56.395Z",
+  "updatedAt": "2026-12-04T07:39:49.840Z",
   "games": [
     {
       "id": "4541435",
@@ -22,7 +22,7 @@
       "blurb": "Fly, trade and fight in a living star system. Arcade space sim in alpha.",
       "genre": "Simulation",
       "thumb": "https://img.itch.zone/aW1nLzMyODI4NDI0LnBuZw==/315x250%23c/EfCMYw.png",
-      "cover": "",
+      "cover": "https://img.itch.zone/aW1nLzMyODI4NDI0LnBuZw==/original/sl5DPk.png",
       "status": "In development",
       "updated": "26 November 2026 @ 10:15 UTC",
       "platforms": [
@@ -36,7 +36,7 @@
       "blurb": "Projeto final do curso Superior em Tecnologia de Jogos Digitais",
       "genre": "Adventure",
       "thumb": "https://img.itch.zone/aW1nLzEwMDE5MDYzLnBuZw==/315x250%23c/WJzCCI.png",
-      "cover": "",
+      "cover": "https://img.itch.zone/aW1nLzEwMDE5MDYzLnBuZw==/original/j5OHJa.png",
       "status": "Prototype",
       "updated": "",
       "platforms": []
@@ -48,7 +48,7 @@
       "blurb": "Jogo desenvolvido durante meu curso.",
       "genre": "Puzzle",
       "thumb": "https://img.itch.zone/aW1nLzEwMDE5Mzk4LmpwZw==/315x250%23c/o8Zh%2Bg.jpg",
-      "cover": "",
+      "cover": "https://img.itch.zone/aW1nLzEwMDE5Mzk4LmpwZw==/original/EHt0Om.jpg",
       "status": "Prototype",
       "updated": "",
       "platforms": []
@@ -92,7 +92,7 @@
       "title": "A PLATAFORMA E OS DIRIGÍVEIS - All Of Create - #08",
       "url": "https://www.youtube.com/watch?v=nmUIOh-ZG64",
       "published": "2026-07-20T15:45:03+00:00",
-      "views": 89,
+      "views": 91,
       "thumb": "https://i.ytimg.com/vi/nmUIOh-ZG64/hqdefault.jpg"
     },
     {
@@ -108,7 +108,7 @@
       "title": "APPLIED FACIL! SETUP BÁSICO PARA EARLY GAME!  - All Of Create - #06",
       "url": "https://www.youtube.com/watch?v=rRNz59JIUFk",
       "published": "2026-07-13T15:00:02+00:00",
-      "views": 65,
+      "views": 67,
       "thumb": "https://i.ytimg.com/vi/rRNz59JIUFk/hqdefault.jpg"
     },
     {
@@ -130,21 +130,21 @@
   ],
   "repos": [
     {
+      "name": "raphaelgollner.github.io",
+      "url": "https://github.com/raphaelgollner/raphaelgollner.github.io",
+      "description": "",
+      "language": "HTML",
+      "homepage": "",
+      "pushed": "2026-12-02T01:49:57Z",
+      "stars": 0
+    },
+    {
       "name": "PulseFactor",
       "url": "https://github.com/raphaelgollner/PulseFactor",
       "description": "",
       "language": "C#",
       "homepage": "",
       "pushed": "2026-12-01T23:47:17Z",
-      "stars": 0
-    },
-    {
-      "name": "raphaelgollner.github.io",
-      "url": "https://github.com/raphaelgollner/raphaelgollner.github.io",
-      "description": "",
-      "language": "HTML",
-      "homepage": "",
-      "pushed": "2026-12-01T01:35:32Z",
       "stars": 0
     },
     {
