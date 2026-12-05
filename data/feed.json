@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:59:44.846Z",
+  "updatedAt": "2026-12-05T20:11:06.048Z",
   "games": [
     {
       "id": "4541435",
@@ -19,12 +19,12 @@
       "id": "1212078",
       "title": "Pulse Factor",
       "url": "https://raphaelgollner.itch.io/pulse-factor",
-      "blurb": "Fly, trade and fight in a living star system. Arcade space sim in alpha.",
+      "blurb": "A sandbox space game: fly, trade, mine and fight in the Tau Ceti system. In alpha.",
       "genre": "Simulation",
-      "thumb": "https://img.itch.zone/aW1nLzMyODI4NDI0LnBuZw==/315x250%23c/EfCMYw.png",
-      "cover": "https://img.itch.zone/aW1nLzMyODI4NDI0LnBuZw==/original/sl5DPk.png",
+      "thumb": "https://img.itch.zone/aW1nLzMzMzE0NjMwLnBuZw==/315x250%23c/bCecZ9.png",
+      "cover": "",
       "status": "In development",
-      "updated": "26 November 2026 @ 10:15 UTC",
+      "updated": "05 December 2026 @ 00:00 UTC",
       "platforms": [
         "Windows"
       ]
@@ -36,7 +36,7 @@
       "blurb": "Projeto final do curso Superior em Tecnologia de Jogos Digitais",
       "genre": "Adventure",
       "thumb": "https://img.itch.zone/aW1nLzEwMDE5MDYzLnBuZw==/315x250%23c/WJzCCI.png",
-      "cover": "https://img.itch.zone/aW1nLzEwMDE5MDYzLnBuZw==/original/j5OHJa.png",
+      "cover": "",
       "status": "Prototype",
       "updated": "",
       "platforms": []
@@ -48,7 +48,7 @@
       "blurb": "Jogo desenvolvido durante meu curso.",
       "genre": "Puzzle",
       "thumb": "https://img.itch.zone/aW1nLzEwMDE5Mzk4LmpwZw==/315x250%23c/o8Zh%2Bg.jpg",
-      "cover": "https://img.itch.zone/aW1nLzEwMDE5Mzk4LmpwZw==/original/EHt0Om.jpg",
+      "cover": "",
       "status": "Prototype",
       "updated": "",
       "platforms": []
@@ -135,7 +135,7 @@
       "description": "",
       "language": "HTML",
       "homepage": "",
-      "pushed": "2026-12-04T20:34:42Z",
+      "pushed": "2026-12-05T06:59:45Z",
       "stars": 0
     },
     {
