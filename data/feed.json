@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:41:13.351Z",
+  "updatedAt": "2026-12-08T17:57:21.262Z",
   "games": [
     {
       "id": "4541435",
@@ -10,7 +10,7 @@
       "thumb": "https://img.itch.zone/aW1nLzMxNjgzOTI3LnBuZw==/315x250%23c/wpae4k.png",
       "cover": "",
       "status": "In development",
-      "updated": "08 November 2026 @ 13:53 UTC",
+      "updated": "",
       "platforms": [
         "Windows"
       ]
@@ -48,7 +48,7 @@
       "blurb": "Jogo desenvolvido durante meu curso.",
       "genre": "Puzzle",
       "thumb": "https://img.itch.zone/aW1nLzEwMDE5Mzk4LmpwZw==/315x250%23c/o8Zh%2Bg.jpg",
-      "cover": "",
+      "cover": "https://img.itch.zone/aW1nLzEwMDE5Mzk4LmpwZw==/original/EHt0Om.jpg",
       "status": "Prototype",
       "updated": "",
       "platforms": []
@@ -135,7 +135,7 @@
       "description": "",
       "language": "HTML",
       "homepage": "",
-      "pushed": "2026-12-07T07:22:37Z",
+      "pushed": "2026-12-08T01:41:14Z",
       "stars": 0
     },
     {
