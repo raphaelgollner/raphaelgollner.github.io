@@ -127,43 +127,5 @@
       "views": 145,
       "thumb": "https://i.ytimg.com/vi/rM9T1w9IhCk/hqdefault.jpg"
     }
-  ],
-  "repos": [
-    {
-      "name": "raphaelgollner.github.io",
-      "url": "https://github.com/raphaelgollner/raphaelgollner.github.io",
-      "description": "",
-      "language": "HTML",
-      "homepage": "",
-      "pushed": "2026-12-15T09:52:55Z",
-      "stars": 0
-    },
-    {
-      "name": "PulseFactor",
-      "url": "https://github.com/raphaelgollner/PulseFactor",
-      "description": "",
-      "language": "C#",
-      "homepage": "",
-      "pushed": "2026-12-01T23:47:17Z",
-      "stars": 0
-    },
-    {
-      "name": "r4zz0r_sc_companion",
-      "url": "https://github.com/raphaelgollner/r4zz0r_sc_companion",
-      "description": "Companion para te auxiliar nas atividades envolvendo comércio, mineração e salvage dentro do Star Citizen.",
-      "language": "TypeScript",
-      "homepage": "",
-      "pushed": "2026-11-24T13:02:11Z",
-      "stars": 0
-    },
-    {
-      "name": "IdleFactory",
-      "url": "https://github.com/raphaelgollner/IdleFactory",
-      "description": "",
-      "language": "",
-      "homepage": "",
-      "pushed": "2026-10-31T01:06:55Z",
-      "stars": 0
-    }
   ]
 }

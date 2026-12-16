@@ -83,27 +83,8 @@ async function youtube() {
     });
 }
 
-async function github() {
-    const r = await fetch(`https://api.github.com/users/${ITCH_USER}/repos?sort=pushed&per_page=30`, {
-        headers: { ...UA, Accept: 'application/vnd.github+json' },
-    });
-    if (!r.ok) throw new Error(`${r.status} na API do GitHub`);
-    const repos = await r.json();
-    return repos
-        .filter((x) => !x.fork && !x.archived)
-        .map((x) => ({
-            name: x.name,
-            url: x.html_url,
-            description: x.description || '',
-            language: x.language || '',
-            homepage: x.homepage || '',
-            pushed: x.pushed_at,
-            stars: x.stargazers_count,
-        }));
-}
 
-
-const sources = { games: itch, videos: youtube, repos: github };
+const sources = { games: itch, videos: youtube };
 const results = await Promise.allSettled(Object.values(sources).map((fn) => fn()));
 const feed = { updatedAt: new Date().toISOString() };
 Object.keys(sources).forEach((key, i) => {
@@ -118,4 +99,4 @@ Object.keys(sources).forEach((key, i) => {
 
 await mkdir(new URL('../data/', import.meta.url), { recursive: true });
 await writeFile(OUT, JSON.stringify(feed, null, 2) + '\n');
-console.log(`ok: ${feed.games.length} jogos, ${feed.videos.length} vídeos, ${feed.repos.length} repos`);
+console.log(`ok: ${feed.games.length} jogos, ${feed.videos.length} vídeos`);
